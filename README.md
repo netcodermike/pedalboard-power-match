@@ -20,3 +20,9 @@ Each entry is a unique name, positive voltage and positive current in mA. This w
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `spareCurrentMa`
+
+Current headroom in milliamps per assigned pedal, relative to the matched output.
+
+Every JSON object must have unique field names, including nested records.
